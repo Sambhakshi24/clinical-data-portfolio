@@ -1,0 +1,44 @@
+---
+title: Sepsis Early Warning System
+subtitle: Real-time Predictive Modeling for ICU Patients
+date: 2024-01-15
+coverImage: /assets/projects/sepsis.jpg
+description: "Developed a machine learning model to predict sepsis onset 6 hours in advance using vital signs and lab results from the MIMIC-III database."
+metrics:
+  - value: "0.85"
+    label: AUC-ROC
+    color: '#00F0FF'
+  - value: "6 Hours"
+    label: Early Detection
+    color: '#7000FF'
+  - value: "92%"
+    label: Sensitivity
+    color: '#00FF9D'
+techStack:
+  - Python
+  - Scikit-learn
+  - SQL
+  - Docker
+icon: activity
+projectDocument: /assets/projects/sepsis-case-study.pdf
+---
+# Project Overview
+
+Sepsis is a life-threatening condition that arises when the body's response to infection causes injury to its own tissues and organs. Early detection is critical for improving patient outcomes.
+
+## Objectives
+- Develop a predictive model using electronic health records (EHR).
+- Achieve high sensitivity to minimize false negatives.
+- Deploy the model as a real-time API.
+
+## Methodology
+1. **Data Extraction**: Queried MIMIC-III database for ICU admissions.
+2. **Preprocessing**: Handled missing values with imputation and engineered features (e.g., shock index).
+3. **Modeling**: Trained XGBoost and Random Forest classifiers.
+4. **Evaluation**: Optimized for AUC-ROC and F1-score.
+
+## Results
+The model achieved an **AUC-ROC of 0.85** and successfully predicted sepsis onset **6 hours** prior to clinical recognition in the test set.
+
+## Conclusion
+This system demonstrates the potential of AI in critical care settings to assist clinicians in early intervention.

@@ -1,0 +1,19 @@
+role: AI & Data Trainer
+company: Outlier AI
+period: July 2025 – Present
+description: "Analyzed and validated multimodal time-series data using Python and SQL. Designed complex biological reasoning tasks to evaluate AI performance."
+highlights:
+  - "Analyzed and validated multimodal time-series data using Python and SQL"
+  - "Designed complex biological reasoning tasks to evaluate AI performance"
+  - "Built structured evaluation frameworks for model limitations"
+  - "Maintained version-controlled analysis logic with Git workflows"
+metrics:
+  - value: "1,000+"
+    label: Samples Validated
+    trend: "+25%"
+  - value: "30%"
+    label: Logic Failures Reduced
+    trend: "-30%"
+  - value: "25%"
+    label: Consistency Improved
+    trend: "+25%"

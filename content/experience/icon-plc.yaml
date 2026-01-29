@@ -1,0 +1,19 @@
+role: Clinical Data Coordinator II
+company: ICON PLC
+period: July 2021 – February 2023
+description: "Processed physiological time-series data (PK, ECG, lab values) from Phase I–IV trials. Wrote SQL queries to extract and validate large datasets."
+highlights:
+  - "Processed physiological time-series data (PK, ECG, lab values) from Phase I–IV trials"
+  - "Wrote SQL queries to extract and validate large datasets"
+  - "Supported device-integrated studies with ePRO and digital health tech"
+  - "Translated statistical findings into plain-language summaries"
+metrics:
+  - value: "50K+"
+    label: Patient Records
+    trend: "+25%"
+  - value: "30%"
+    label: Data Reliability
+    trend: "+30%"
+  - value: "40%"
+    label: Query Resolution
+    trend: "+40%"

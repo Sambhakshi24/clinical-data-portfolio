@@ -1,0 +1,19 @@
+role: Team Lead – Clinical Data Management
+company: Cognizant Technology Solutions
+period: March 2023 – October 2023
+description: "Managed ingestion of high-frequency clinical time-series data from ECG, labs, biomarkers. Performed root-cause analysis to distinguish biological vs. technical artifacts."
+highlights:
+  - "Managed ingestion of high-frequency clinical time-series data from ECG, labs, biomarkers"
+  - "Performed root-cause analysis to distinguish biological vs. technical artifacts"
+  - "Developed automated QC pipelines in Python for outlier detection"
+  - "Created interactive dashboards in Power BI and SAS Visual Analytics"
+metrics:
+  - value: "100K+"
+    label: Records Processed
+    trend: "+25%"
+  - value: "60%"
+    label: Validation Time Cut
+    trend: "-60%"
+  - value: "35%"
+    label: Anomaly Escape Reduced
+    trend: "-35%"
